@@ -26,7 +26,7 @@ Bcrypt Password Hashing
 
 1. Clone repository
 
-git clone https://github.com/yourusername/task-manager-api
+git clone https://github.com/Krishkumar2005/team-task-manager-api.git
 
 2. Install dependencies
 
