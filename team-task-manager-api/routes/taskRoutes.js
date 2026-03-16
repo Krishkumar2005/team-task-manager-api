@@ -18,6 +18,9 @@ router.put("/:id", protect, updateTask);
 router.delete("/:id", protect, deleteTask);
 
 // admin only
-router.get("/admin/all", protect, isAdmin, getTasks)
+router.get("/admin/all", protect, isAdmin, getTasks);
+router.get("/admin/:id", protect, isAdmin, getTaskById);
+router.put("/admin/:id", protect, isAdmin, updateTask);
+router.delete("/admin/:id", protect, isAdmin, deleteTask);
 
 export default router;
