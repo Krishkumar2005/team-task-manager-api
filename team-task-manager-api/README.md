@@ -72,4 +72,4 @@ GET /tasks/admin/all
 
 ## Testing
 
-Use Postman collection provided in the repository.
+Use Postman collection : https://bold-resonance-975193.postman.co/workspace/My-Workspace~7a3d5551-9967-4861-8f8e-05a98098bf69/collection/34694901-953b5346-baac-4c5c-a986-3b624b7c08e8?action=share&source=copy-link&creator=34694901.
